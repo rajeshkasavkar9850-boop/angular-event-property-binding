@@ -1,0 +1,47 @@
+
+
+<p>
+    This is the Angular project devloped by {{title}} and id is {{userId}}
+</p>
+
+<button class="btn btn-primary">Click Me</button>
+
+<p [innerHTML]="testHTML">
+    <!-- {{testHTML}} //it showbecause it is property binding <p>Lorem ipsum dolor sit amet.</p>// -->
+</p>
+<br>
+
+<div class="form-group">
+    <h2>property binding</h2>
+    <input [value]="userName"
+     type="text" class="form-control">
+   <br>
+     <img [src]="imgSrc" alt="success image">
+</div>
+
+
+<!-- EVENT BINDING -->
+<h3 class="mt-4 text-center">Search Product</h3>
+<div 
+(keyup)="onSearch($event)"
+class="form-group">
+    <input type="text" class="form-control">
+</div>
+<!--============== OR =========== -->
+<br>
+
+<h3 class="mt-4 text-center">Search Product 1</h3>
+<div 
+
+class="form-group">
+    <input 
+    #productName
+    type="text" class="form-control">
+
+    <!-- <button (click)="onSearch1(productName)"
+    class="btn btn-primary mt-3">Search Product</button> -->
+
+    <button (click)="onSearch2()"
+    class="btn btn-primary mt-3">Search Product</button>
+</div>
+
